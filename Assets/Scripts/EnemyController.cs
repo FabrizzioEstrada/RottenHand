@@ -13,6 +13,9 @@ public class EnemyController : MonoBehaviour
     [Header("UI Barra de Vida")]
     public BarraVidaEnemigo barraVida;
 
+    [Header("Loot / Recompensa")]
+    public GameObject objetoASoltar; // Arrastra aquí el Prefab del Cuchillo (Opcional)
+
     [Header("Ataque del Zombi")]
     public float tiempoEntreAtaques = 1.0f;
     private float tiempoSiguienteAtaque;
@@ -161,6 +164,14 @@ public class EnemyController : MonoBehaviour
         muerto = true;
         movement = Vector2.zero;
         Debug.Log("¡El zombi ha muerto!");
+
+        // Si tiene un objeto asignado, lo instancia un poco más abajo (hacia el piso)
+        if (objetoASoltar != null)
+        {
+            Vector3 posicionPiso = transform.position + new Vector3(0, -0.9f, 0); // Ajusta -0.8f si necesitas que baje más o menos
+            Instantiate(objetoASoltar, posicionPiso, Quaternion.identity);
+        }
+
         Destroy(gameObject);
     }
 
