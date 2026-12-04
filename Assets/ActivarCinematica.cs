@@ -10,6 +10,7 @@ public class ActivarCinematica : MonoBehaviour
         if (other.CompareTag("Player"))
         {
             controlador.IniciarCinematica();
+
             gameObject.SetActive(false);
         }
     }

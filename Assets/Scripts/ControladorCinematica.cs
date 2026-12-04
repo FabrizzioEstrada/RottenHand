@@ -6,10 +6,15 @@ using System.Collections;
 
 public class ControladorCinematica : MonoBehaviour
 {
+    [Header("Elementos de la cinematica")]
     public GameObject panelNegro;
     public Image imagenCinematica;
     public Sprite[] imagenes;
 
+    [Header("Jugador")]
+    public Movimiento2d movimientoJugador;
+
+    [Header("Configuracion")]
     public float velocidadOscurecer = 1f;
 
     private int imagenActual = 0;
@@ -24,10 +29,7 @@ public class ControladorCinematica : MonoBehaviour
         grupoNegro = panelNegro.GetComponent<CanvasGroup>();
         fondoNegro = panelNegro.GetComponent<Image>();
 
-        // Forzar el color negro del fondo
         fondoNegro.color = Color.black;
-
-        // Mantener el Sprite del fondo para que se dibuje
         fondoNegro.enabled = true;
 
         grupoNegro.alpha = 0;
@@ -46,14 +48,27 @@ public class ControladorCinematica : MonoBehaviour
 
     IEnumerator ReproducirCinematica()
     {
+        if (imagenes == null || imagenes.Length == 0)
+        {
+            Debug.LogError("No hay imagenes asignadas a la cinematica.");
+            yield break;
+        }
+
         cinematicaActiva = true;
         imagenActual = 0;
+
+        // Desactivar el movimiento del jugador
+        if (movimientoJugador != null)
+        {
+            movimientoJugador.enabled = false;
+        }
 
         grupoNegro.alpha = 0;
         fondoNegro.color = Color.black;
 
         panelNegro.SetActive(true);
 
+        // Detener el tiempo del juego
         Time.timeScale = 0;
 
         // Oscurecer la pantalla
@@ -72,7 +87,7 @@ public class ControladorCinematica : MonoBehaviour
         imagenCinematica.sprite = imagenes[imagenActual];
         imagenCinematica.enabled = true;
 
-        // Avanzar imágenes con ESPACIO
+        // Pasar imagenes con ESPACIO
         while (true)
         {
             if (Keyboard.current != null &&
@@ -81,7 +96,9 @@ public class ControladorCinematica : MonoBehaviour
                 imagenActual++;
 
                 if (imagenActual >= imagenes.Length)
+                {
                     break;
+                }
 
                 imagenCinematica.sprite = imagenes[imagenActual];
             }
@@ -89,9 +106,10 @@ public class ControladorCinematica : MonoBehaviour
             yield return null;
         }
 
+        // Ocultar las imagenes
         imagenCinematica.enabled = false;
 
-        // Recuperar el escenario
+        // Quitar el oscurecimiento
         while (grupoNegro.alpha > 0)
         {
             grupoNegro.alpha = Mathf.MoveTowards(
@@ -105,7 +123,24 @@ public class ControladorCinematica : MonoBehaviour
 
         panelNegro.SetActive(false);
 
+        // Esperar hasta que el jugador suelte ESPACIO
+        while (Keyboard.current != null &&
+               Keyboard.current.spaceKey.isPressed)
+        {
+            yield return null;
+        }
+
+        // Esperar un frame adicional
+        yield return null;
+
+        // Recuperar el tiempo del juego
         Time.timeScale = 1;
+
+        // Devolver el movimiento al jugador
+        if (movimientoJugador != null)
+        {
+            movimientoJugador.enabled = true;
+        }
 
         cinematicaActiva = false;
         finalizada = true;
