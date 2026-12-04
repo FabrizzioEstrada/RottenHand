@@ -20,6 +20,10 @@ public class Movimiento2d : MonoBehaviour
     public float vidaMaxima = 100f;
 
     private bool recibiendoDanio;
+    private bool muerto = false;
+
+    [Header("Pantalla de muerte")]
+    public ControladorMuerte controladorMuerte;
 
     public Animator animator;
 
@@ -66,13 +70,17 @@ public class Movimiento2d : MonoBehaviour
         }
     }
 
-    private void AlSaltar(InputAction.CallbackContext contexto)
+    private void AlSaltar(UnityEngine.InputSystem.InputAction.CallbackContext contexto)
     {
-        Saltar();
+        if (!muerto)
+            Saltar();
     }
 
     private void Update()
     {
+        if (muerto)
+            return;
+
         direccion = Controles.Movimiento.Mover.ReadValue<Vector2>();
 
         if (controladorSuelo != null)
@@ -112,7 +120,7 @@ public class Movimiento2d : MonoBehaviour
                 inventario.EquiparSlotRapido(3);
         }
 
-        // ATACAR CON EL BOTÓN IZQUIERDO DEL MOUSE
+        // ATACAR CON EL BOTON IZQUIERDO DEL MOUSE
         if (Mouse.current != null &&
             Mouse.current.leftButton.wasPressedThisFrame)
         {
@@ -122,6 +130,9 @@ public class Movimiento2d : MonoBehaviour
 
     private void FixedUpdate()
     {
+        if (muerto)
+            return;
+
         if (rb2D != null)
         {
             rb2D.linearVelocity = new Vector2(
@@ -144,7 +155,7 @@ public class Movimiento2d : MonoBehaviour
 
     private void EjecutarAccionSegunObjeto()
     {
-        if (inventario == null)
+        if (inventario == null || muerto)
             return;
 
         if (inventario.armaActual == "Puno")
@@ -157,10 +168,9 @@ public class Movimiento2d : MonoBehaviour
             UsarBotiquin();
     }
 
-
     private void UsarBotiquin()
     {
-        if (inventario == null)
+        if (inventario == null || muerto)
             return;
 
         if (inventario.cantidadBotiquines <= 0)
@@ -182,10 +192,9 @@ public class Movimiento2d : MonoBehaviour
         inventario.UsarBotiquin();
     }
 
-
     public void AtacarPuno()
     {
-        if (atacando || atacandoCuchillo)
+        if (muerto || atacando || atacandoCuchillo)
             return;
 
         atacando = true;
@@ -208,7 +217,7 @@ public class Movimiento2d : MonoBehaviour
 
     public void AtacarCuchillo()
     {
-        if (atacando || atacandoCuchillo)
+        if (muerto || atacando || atacandoCuchillo)
             return;
 
         atacandoCuchillo = true;
@@ -280,27 +289,56 @@ public class Movimiento2d : MonoBehaviour
 
     public void RecibeDanio(Vector2 direccion, int cantDanio)
     {
-        if (!recibiendoDanio)
+        if (muerto || recibiendoDanio)
+            return;
+
+        recibiendoDanio = true;
+
+        vida -= cantDanio;
+
+        if (vida <= 0)
         {
-            recibiendoDanio = true;
-
-            vida -= cantDanio;
-
-            if (vida <= 0)
-                vida = 0;
-
-            if (rb2D != null)
-            {
-                Vector2 rebote = new Vector2(
-                    transform.position.x - direccion.x,
-                    1
-                ).normalized;
-
-                rb2D.AddForce(rebote, ForceMode2D.Impulse);
-            }
-
-            Invoke(nameof(DesactivaDanio), 0.5f);
+            vida = 0;
+            Morir();
+            return;
         }
+
+        if (rb2D != null)
+        {
+            Vector2 rebote = new Vector2(
+                transform.position.x - direccion.x,
+                1
+            ).normalized;
+
+            rb2D.AddForce(rebote, ForceMode2D.Impulse);
+        }
+
+        Invoke(nameof(DesactivaDanio), 0.5f);
+    }
+
+    private void Morir()
+    {
+        if (muerto)
+            return;
+
+        muerto = true;
+        direccion = Vector2.zero;
+
+        if (rb2D != null)
+        {
+            rb2D.linearVelocity = Vector2.zero;
+        }
+
+        if (controladorMuerte != null)
+        {
+            controladorMuerte.IniciarMuerte();
+        }
+        else
+        {
+            Debug.LogError("No se ha asignado el ControladorMuerte al jugador.");
+        }
+
+        enabled = false;
     }
 
     public void DesactivaDanio()
