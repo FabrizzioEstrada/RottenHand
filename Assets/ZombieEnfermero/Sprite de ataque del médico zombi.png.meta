@@ -1,0 +1,749 @@
+fileFormatVersion: 2
+guid: f1940ab2f8d527a4da929ff669b20408
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8145895041731871467
+    second: "Sprite de ataque del m\xE9dico zombi_0"
+  - first:
+      213: -487233649928436405
+    second: "Sprite de ataque del m\xE9dico zombi_1"
+  - first:
+      213: -1976251933211198565
+    second: "Sprite de ataque del m\xE9dico zombi_2"
+  - first:
+      213: 2295468278862664059
+    second: "Sprite de ataque del m\xE9dico zombi_3"
+  - first:
+      213: 8919469618799140620
+    second: "Sprite de ataque del m\xE9dico zombi_4"
+  - first:
+      213: 4846985177155182453
+    second: "Sprite de ataque del m\xE9dico zombi_5"
+  - first:
+      213: 2386768974802176576
+    second: "Sprite de ataque del m\xE9dico zombi_6"
+  - first:
+      213: -7207091911788216259
+    second: "Sprite de ataque del m\xE9dico zombi_7"
+  - first:
+      213: -2627678503564348748
+    second: "Sprite de ataque del m\xE9dico zombi_8"
+  - first:
+      213: 8539561393935010320
+    second: "Sprite de ataque del m\xE9dico zombi_9"
+  - first:
+      213: 431678479869889039
+    second: "Sprite de ataque del m\xE9dico zombi_10"
+  - first:
+      213: -4434525473732068909
+    second: "Sprite de ataque del m\xE9dico zombi_11"
+  - first:
+      213: -6530293956979317818
+    second: "Sprite de ataque del m\xE9dico zombi_12"
+  - first:
+      213: -1601781220144178372
+    second: "Sprite de ataque del m\xE9dico zombi_13"
+  - first:
+      213: 5423555034048748000
+    second: "Sprite de ataque del m\xE9dico zombi_14"
+  - first:
+      213: -3096759876569028986
+    second: "Sprite de ataque del m\xE9dico zombi_15"
+  - first:
+      213: 7655043600285588524
+    second: "Sprite de ataque del m\xE9dico zombi_16"
+  - first:
+      213: 1912416447220436739
+    second: "Sprite de ataque del m\xE9dico zombi_17"
+  - first:
+      213: 4490720501192543665
+    second: "Sprite de ataque del m\xE9dico zombi_18"
+  - first:
+      213: 4721497092334177748
+    second: "Sprite de ataque del m\xE9dico zombi_19"
+  - first:
+      213: -3835646493324827224
+    second: "Sprite de ataque del m\xE9dico zombi_20"
+  - first:
+      213: 4646352849129970080
+    second: "Sprite de ataque del m\xE9dico zombi_21"
+  - first:
+      213: 6045324074162060540
+    second: "Sprite de ataque del m\xE9dico zombi_22"
+  - first:
+      213: 6805722924418755333
+    second: "Sprite de ataque del m\xE9dico zombi_23"
+  - first:
+      213: 7675562181454972293
+    second: "Sprite de ataque del m\xE9dico zombi_24"
+  - first:
+      213: 832741985067432714
+    second: "Sprite de ataque del m\xE9dico zombi_25"
+  - first:
+      213: 2581564217195454288
+    second: "Sprite de ataque del m\xE9dico zombi_26"
+  - first:
+      213: 1594846549654982875
+    second: "Sprite de ataque del m\xE9dico zombi_27"
+  - first:
+      213: 7029100125511889675
+    second: "Sprite de ataque del m\xE9dico zombi_28"
+  - first:
+      213: 315301499824190461
+    second: "Sprite de ataque del m\xE9dico zombi_29"
+  - first:
+      213: 4013116171152533481
+    second: "Sprite de ataque del m\xE9dico zombi_30"
+  - first:
+      213: -3754587711638122226
+    second: "Sprite de ataque del m\xE9dico zombi_31"
+  - first:
+      213: 110405945333739514
+    second: "Sprite de ataque del m\xE9dico zombi_32"
+  - first:
+      213: 8763991978786655108
+    second: "Sprite de ataque del m\xE9dico zombi_33"
+  - first:
+      213: -5510573434790294799
+    second: "Sprite de ataque del m\xE9dico zombi_34"
+  - first:
+      213: 4218119818416902413
+    second: "Sprite de ataque del m\xE9dico zombi_35"
+  - first:
+      213: -6370691782698289526
+    second: "Sprite de ataque del m\xE9dico zombi_36"
+  - first:
+      213: -5863997188817071591
+    second: "Sprite de ataque del m\xE9dico zombi_37"
+  - first:
+      213: 7769922563525196873
+    second: "Sprite de ataque del m\xE9dico zombi_38"
+  - first:
+      213: 7906740024282118439
+    second: "Sprite de ataque del m\xE9dico zombi_39"
+  - first:
+      213: -820470400352636053
+    second: "Sprite de ataque del m\xE9dico zombi_40"
+  - first:
+      213: 926134087470345783
+    second: "Sprite de ataque del m\xE9dico zombi_41"
+  - first:
+      213: 6974894930415568051
+    second: "Sprite de ataque del m\xE9dico zombi_42"
+  - first:
+      213: -597488189137090768
+    second: "Sprite de ataque del m\xE9dico zombi_43"
+  - first:
+      213: 8065087424322771260
+    second: "Sprite de ataque del m\xE9dico zombi_44"
+  - first:
+      213: 1474733550544041383
+    second: "Sprite de ataque del m\xE9dico zombi_45"
+  - first:
+      213: -8199341363375607883
+    second: "Sprite de ataque del m\xE9dico zombi_46"
+  - first:
+      213: 6248194322294584019
+    second: "Sprite de ataque del m\xE9dico zombi_47"
+  - first:
+      213: 1940185537277749077
+    second: "Sprite de ataque del m\xE9dico zombi_48"
+  - first:
+      213: -7238677508451243141
+    second: "Sprite de ataque del m\xE9dico zombi_49"
+  - first:
+      213: -4167905895195234869
+    second: "Sprite de ataque del m\xE9dico zombi_50"
+  - first:
+      213: -8349224072177610008
+    second: "Sprite de ataque del m\xE9dico zombi_51"
+  - first:
+      213: 3354941585179936906
+    second: "Sprite de ataque del m\xE9dico zombi_52"
+  - first:
+      213: 7252817979392092266
+    second: "Sprite de ataque del m\xE9dico zombi_53"
+  - first:
+      213: -3072944370837257001
+    second: "Sprite de ataque del m\xE9dico zombi_54"
+  - first:
+      213: 2512581940568681637
+    second: "Sprite de ataque del m\xE9dico zombi_55"
+  - first:
+      213: -3232124063471943372
+    second: "Sprite de ataque del m\xE9dico zombi_56"
+  - first:
+      213: 6993196180759471541
+    second: "Sprite de ataque del m\xE9dico zombi_57"
+  - first:
+      213: -7301252160765435629
+    second: "Sprite de ataque del m\xE9dico zombi_58"
+  - first:
+      213: 8840578900682785527
+    second: "Sprite de ataque del m\xE9dico zombi_59"
+  - first:
+      213: 6049253528786788891
+    second: "Sprite de ataque del m\xE9dico zombi_60"
+  - first:
+      213: 7310033805681667709
+    second: "Sprite de ataque del m\xE9dico zombi_61"
+  - first:
+      213: -8614326347889956168
+    second: "Sprite de ataque del m\xE9dico zombi_62"
+  - first:
+      213: 2039346608080078750
+    second: "Sprite de ataque del m\xE9dico zombi_63"
+  - first:
+      213: -7893515056121794501
+    second: "Sprite de ataque del m\xE9dico zombi_64"
+  - first:
+      213: 610634675563728959
+    second: "Sprite de ataque del m\xE9dico zombi_65"
+  - first:
+      213: -3089606620479380243
+    second: "Sprite de ataque del m\xE9dico zombi_66"
+  - first:
+      213: 8624663052405417887
+    second: "Sprite de ataque del m\xE9dico zombi_67"
+  - first:
+      213: 8699317530739531294
+    second: "Sprite de ataque del m\xE9dico zombi_68"
+  - first:
+      213: -4710750053088332648
+    second: "Sprite de ataque del m\xE9dico zombi_69"
+  - first:
+      213: 5385283893200874779
+    second: "Sprite de ataque del m\xE9dico zombi_70"
+  - first:
+      213: -1993173207637334605
+    second: "Sprite de ataque del m\xE9dico zombi_71"
+  - first:
+      213: -1825018862403520520
+    second: "Sprite de ataque del m\xE9dico zombi_72"
+  - first:
+      213: 7763635448886966293
+    second: "Sprite de ataque del m\xE9dico zombi_73"
+  - first:
+      213: 931799030150459789
+    second: "Sprite de ataque del m\xE9dico zombi_74"
+  - first:
+      213: -2496387648771534988
+    second: "Sprite de ataque del m\xE9dico zombi_75"
+  - first:
+      213: -144787449376080042
+    second: "Sprite de ataque del m\xE9dico zombi_76"
+  - first:
+      213: 2327638105318685117
+    second: "Sprite de ataque del m\xE9dico zombi_77"
+  - first:
+      213: -5014088219046745188
+    second: "Sprite de ataque del m\xE9dico zombi_78"
+  - first:
+      213: -2123974844633431187
+    second: "Sprite de ataque del m\xE9dico zombi_79"
+  - first:
+      213: 6203738239846180396
+    second: "Sprite de ataque del m\xE9dico zombi_80"
+  - first:
+      213: 1814207807520896735
+    second: "Sprite de ataque del m\xE9dico zombi_81"
+  - first:
+      213: -7245404347489634206
+    second: "Sprite de ataque del m\xE9dico zombi_82"
+  - first:
+      213: 2171914337246801162
+    second: "Sprite de ataque del m\xE9dico zombi_83"
+  - first:
+      213: 412125193737178806
+    second: "Sprite de ataque del m\xE9dico zombi_84"
+  - first:
+      213: 7112393071152526824
+    second: "Sprite de ataque del m\xE9dico zombi_85"
+  - first:
+      213: 45746176984493905
+    second: "Sprite de ataque del m\xE9dico zombi_86"
+  - first:
+      213: 4401181835157650462
+    second: "Sprite de ataque del m\xE9dico zombi_87"
+  - first:
+      213: -1195621025088509893
+    second: "Sprite de ataque del m\xE9dico zombi_88"
+  - first:
+      213: 4907917853760374062
+    second: "Sprite de ataque del m\xE9dico zombi_89"
+  - first:
+      213: 3758367905611367370
+    second: "Sprite de ataque del m\xE9dico zombi_90"
+  - first:
+      213: 862525346508470796
+    second: "Sprite de ataque del m\xE9dico zombi_91"
+  - first:
+      213: 4010062941471018587
+    second: "Sprite de ataque del m\xE9dico zombi_92"
+  - first:
+      213: 652221310818212949
+    second: "Sprite de ataque del m\xE9dico zombi_93"
+  - first:
+      213: 6898269880905044741
+    second: "Sprite de ataque del m\xE9dico zombi_94"
+  - first:
+      213: -107857647213554853
+    second: "Sprite de ataque del m\xE9dico zombi_95"
+  - first:
+      213: -8025769873239291361
+    second: "Sprite de ataque del m\xE9dico zombi_96"
+  - first:
+      213: -5782044647773011471
+    second: "Sprite de ataque del m\xE9dico zombi_97"
+  - first:
+      213: 7982887937982147039
+    second: "Sprite de ataque del m\xE9dico zombi_98"
+  - first:
+      213: -8228991171990783526
+    second: "Sprite de ataque del m\xE9dico zombi_99"
+  - first:
+      213: -6077525980429912473
+    second: "Sprite de ataque del m\xE9dico zombi_100"
+  - first:
+      213: 2436120195367690549
+    second: "Sprite de ataque del m\xE9dico zombi_101"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 70
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "Sprite de ataque del m\xE9dico zombi_11"
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 557
+        width: 235
+        height: 349
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d977c6a3966572c0800000000000000
+      internalID: -4434525473732068909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Sprite de ataque del m\xE9dico zombi_31"
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 555
+        width: 274
+        height: 335
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0153c17e5605ebc0800000000000000
+      internalID: -3754587711638122226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Sprite de ataque del m\xE9dico zombi_32"
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 563
+        width: 261
+        height: 303
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aff65b05f9d388100800000000000000
+      internalID: 110405945333739514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Sprite de ataque del m\xE9dico zombi_33"
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 567
+        width: 291
+        height: 314
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48b83f56544ff9970800000000000000
+      internalID: 8763991978786655108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Sprite de ataque del m\xE9dico zombi_34"
+      rect:
+        serializedVersion: 2
+        x: 1198
+        y: 556
+        width: 325
+        height: 336
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1face9648a28683b0800000000000000
+      internalID: -5510573434790294799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Sprite de ataque del m\xE9dico zombi_65"
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 121
+        width: 265
+        height: 279
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f30138c8009697800800000000000000
+      internalID: 610634675563728959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Sprite de ataque del m\xE9dico zombi_82"
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 112
+        width: 273
+        height: 292
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2683fcd3227237b90800000000000000
+      internalID: -7245404347489634206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Sprite de ataque del m\xE9dico zombi_92"
+      rect:
+        serializedVersion: 2
+        x: 1240
+        y: 112
+        width: 281
+        height: 298
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5e8651cffa96a730800000000000000
+      internalID: 4010062941471018587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Sprite de ataque del m\xE9dico zombi_0"
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 112
+        width: 257
+        height: 278
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d900e5d46de4d094197c2a69b1213c69
+      internalID: -8145895041731871467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 2ec2cfa7a7186a34ea9fb8af979aaa8a
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "Sprite de ataque del m\xE9dico zombi_0": -8145895041731871467
+      "Sprite de ataque del m\xE9dico zombi_1": -487233649928436405
+      "Sprite de ataque del m\xE9dico zombi_10": 431678479869889039
+      "Sprite de ataque del m\xE9dico zombi_100": -6077525980429912473
+      "Sprite de ataque del m\xE9dico zombi_101": 2436120195367690549
+      "Sprite de ataque del m\xE9dico zombi_11": -4434525473732068909
+      "Sprite de ataque del m\xE9dico zombi_12": -6530293956979317818
+      "Sprite de ataque del m\xE9dico zombi_13": -1601781220144178372
+      "Sprite de ataque del m\xE9dico zombi_14": 5423555034048748000
+      "Sprite de ataque del m\xE9dico zombi_15": -3096759876569028986
+      "Sprite de ataque del m\xE9dico zombi_16": 7655043600285588524
+      "Sprite de ataque del m\xE9dico zombi_17": 1912416447220436739
+      "Sprite de ataque del m\xE9dico zombi_18": 4490720501192543665
+      "Sprite de ataque del m\xE9dico zombi_19": 4721497092334177748
+      "Sprite de ataque del m\xE9dico zombi_2": -1976251933211198565
+      "Sprite de ataque del m\xE9dico zombi_20": -3835646493324827224
+      "Sprite de ataque del m\xE9dico zombi_21": 4646352849129970080
+      "Sprite de ataque del m\xE9dico zombi_22": 6045324074162060540
+      "Sprite de ataque del m\xE9dico zombi_23": 6805722924418755333
+      "Sprite de ataque del m\xE9dico zombi_24": 7675562181454972293
+      "Sprite de ataque del m\xE9dico zombi_25": 832741985067432714
+      "Sprite de ataque del m\xE9dico zombi_26": 2581564217195454288
+      "Sprite de ataque del m\xE9dico zombi_27": 1594846549654982875
+      "Sprite de ataque del m\xE9dico zombi_28": 7029100125511889675
+      "Sprite de ataque del m\xE9dico zombi_29": 315301499824190461
+      "Sprite de ataque del m\xE9dico zombi_3": 2295468278862664059
+      "Sprite de ataque del m\xE9dico zombi_30": 4013116171152533481
+      "Sprite de ataque del m\xE9dico zombi_31": -3754587711638122226
+      "Sprite de ataque del m\xE9dico zombi_32": 110405945333739514
+      "Sprite de ataque del m\xE9dico zombi_33": 8763991978786655108
+      "Sprite de ataque del m\xE9dico zombi_34": -5510573434790294799
+      "Sprite de ataque del m\xE9dico zombi_35": 4218119818416902413
+      "Sprite de ataque del m\xE9dico zombi_36": -6370691782698289526
+      "Sprite de ataque del m\xE9dico zombi_37": -5863997188817071591
+      "Sprite de ataque del m\xE9dico zombi_38": 7769922563525196873
+      "Sprite de ataque del m\xE9dico zombi_39": 7906740024282118439
+      "Sprite de ataque del m\xE9dico zombi_4": 8919469618799140620
+      "Sprite de ataque del m\xE9dico zombi_40": -820470400352636053
+      "Sprite de ataque del m\xE9dico zombi_41": 926134087470345783
+      "Sprite de ataque del m\xE9dico zombi_42": 6974894930415568051
+      "Sprite de ataque del m\xE9dico zombi_43": -597488189137090768
+      "Sprite de ataque del m\xE9dico zombi_44": 8065087424322771260
+      "Sprite de ataque del m\xE9dico zombi_45": 1474733550544041383
+      "Sprite de ataque del m\xE9dico zombi_46": -8199341363375607883
+      "Sprite de ataque del m\xE9dico zombi_47": 6248194322294584019
+      "Sprite de ataque del m\xE9dico zombi_48": 1940185537277749077
+      "Sprite de ataque del m\xE9dico zombi_49": -7238677508451243141
+      "Sprite de ataque del m\xE9dico zombi_5": 4846985177155182453
+      "Sprite de ataque del m\xE9dico zombi_50": -4167905895195234869
+      "Sprite de ataque del m\xE9dico zombi_51": -8349224072177610008
+      "Sprite de ataque del m\xE9dico zombi_52": 3354941585179936906
+      "Sprite de ataque del m\xE9dico zombi_53": 7252817979392092266
+      "Sprite de ataque del m\xE9dico zombi_54": -3072944370837257001
+      "Sprite de ataque del m\xE9dico zombi_55": 2512581940568681637
+      "Sprite de ataque del m\xE9dico zombi_56": -3232124063471943372
+      "Sprite de ataque del m\xE9dico zombi_57": 6993196180759471541
+      "Sprite de ataque del m\xE9dico zombi_58": -7301252160765435629
+      "Sprite de ataque del m\xE9dico zombi_59": 8840578900682785527
+      "Sprite de ataque del m\xE9dico zombi_6": 2386768974802176576
+      "Sprite de ataque del m\xE9dico zombi_60": 6049253528786788891
+      "Sprite de ataque del m\xE9dico zombi_61": 7310033805681667709
+      "Sprite de ataque del m\xE9dico zombi_62": -8614326347889956168
+      "Sprite de ataque del m\xE9dico zombi_63": 2039346608080078750
+      "Sprite de ataque del m\xE9dico zombi_64": -7893515056121794501
+      "Sprite de ataque del m\xE9dico zombi_65": 610634675563728959
+      "Sprite de ataque del m\xE9dico zombi_66": -3089606620479380243
+      "Sprite de ataque del m\xE9dico zombi_67": 8624663052405417887
+      "Sprite de ataque del m\xE9dico zombi_68": 8699317530739531294
+      "Sprite de ataque del m\xE9dico zombi_69": -4710750053088332648
+      "Sprite de ataque del m\xE9dico zombi_7": -7207091911788216259
+      "Sprite de ataque del m\xE9dico zombi_70": 5385283893200874779
+      "Sprite de ataque del m\xE9dico zombi_71": -1993173207637334605
+      "Sprite de ataque del m\xE9dico zombi_72": -1825018862403520520
+      "Sprite de ataque del m\xE9dico zombi_73": 7763635448886966293
+      "Sprite de ataque del m\xE9dico zombi_74": 931799030150459789
+      "Sprite de ataque del m\xE9dico zombi_75": -2496387648771534988
+      "Sprite de ataque del m\xE9dico zombi_76": -144787449376080042
+      "Sprite de ataque del m\xE9dico zombi_77": 2327638105318685117
+      "Sprite de ataque del m\xE9dico zombi_78": -5014088219046745188
+      "Sprite de ataque del m\xE9dico zombi_79": -2123974844633431187
+      "Sprite de ataque del m\xE9dico zombi_8": -2627678503564348748
+      "Sprite de ataque del m\xE9dico zombi_80": 6203738239846180396
+      "Sprite de ataque del m\xE9dico zombi_81": 1814207807520896735
+      "Sprite de ataque del m\xE9dico zombi_82": -7245404347489634206
+      "Sprite de ataque del m\xE9dico zombi_83": 2171914337246801162
+      "Sprite de ataque del m\xE9dico zombi_84": 412125193737178806
+      "Sprite de ataque del m\xE9dico zombi_85": 7112393071152526824
+      "Sprite de ataque del m\xE9dico zombi_86": 45746176984493905
+      "Sprite de ataque del m\xE9dico zombi_87": 4401181835157650462
+      "Sprite de ataque del m\xE9dico zombi_88": -1195621025088509893
+      "Sprite de ataque del m\xE9dico zombi_89": 4907917853760374062
+      "Sprite de ataque del m\xE9dico zombi_9": 8539561393935010320
+      "Sprite de ataque del m\xE9dico zombi_90": 3758367905611367370
+      "Sprite de ataque del m\xE9dico zombi_91": 862525346508470796
+      "Sprite de ataque del m\xE9dico zombi_92": 4010062941471018587
+      "Sprite de ataque del m\xE9dico zombi_93": 652221310818212949
+      "Sprite de ataque del m\xE9dico zombi_94": 6898269880905044741
+      "Sprite de ataque del m\xE9dico zombi_95": -107857647213554853
+      "Sprite de ataque del m\xE9dico zombi_96": -8025769873239291361
+      "Sprite de ataque del m\xE9dico zombi_97": -5782044647773011471
+      "Sprite de ataque del m\xE9dico zombi_98": 7982887937982147039
+      "Sprite de ataque del m\xE9dico zombi_99": -8228991171990783526
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

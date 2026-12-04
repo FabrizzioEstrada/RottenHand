@@ -1,0 +1,1098 @@
+fileFormatVersion: 2
+guid: 5cc68d08111344347ae990bd97f670dd
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6293501985453434243
+    second: Hoja de sprites de enfermero zombi_0
+  - first:
+      213: -4784719703288023515
+    second: Hoja de sprites de enfermero zombi_1
+  - first:
+      213: 2894655575810442933
+    second: Hoja de sprites de enfermero zombi_2
+  - first:
+      213: 245544326587660845
+    second: Hoja de sprites de enfermero zombi_3
+  - first:
+      213: -7095495345118326535
+    second: Hoja de sprites de enfermero zombi_4
+  - first:
+      213: 5862558490729541659
+    second: Hoja de sprites de enfermero zombi_5
+  - first:
+      213: 2000151459421109948
+    second: Hoja de sprites de enfermero zombi_6
+  - first:
+      213: 7401145595852671179
+    second: Hoja de sprites de enfermero zombi_7
+  - first:
+      213: 5751087207924575912
+    second: Hoja de sprites de enfermero zombi_8
+  - first:
+      213: 8999645550319618814
+    second: Hoja de sprites de enfermero zombi_9
+  - first:
+      213: 1224279821976619993
+    second: Hoja de sprites de enfermero zombi_10
+  - first:
+      213: -5907144214655007514
+    second: Hoja de sprites de enfermero zombi_11
+  - first:
+      213: 4677071456267196545
+    second: Hoja de sprites de enfermero zombi_12
+  - first:
+      213: 1151473861685913098
+    second: Hoja de sprites de enfermero zombi_13
+  - first:
+      213: 1894371807628338641
+    second: Hoja de sprites de enfermero zombi_14
+  - first:
+      213: -6718342757800031978
+    second: Hoja de sprites de enfermero zombi_15
+  - first:
+      213: 192948201780055895
+    second: Hoja de sprites de enfermero zombi_16
+  - first:
+      213: 8316418129537135590
+    second: Hoja de sprites de enfermero zombi_17
+  - first:
+      213: -2201928677013164982
+    second: Hoja de sprites de enfermero zombi_18
+  - first:
+      213: -210470631098489803
+    second: Hoja de sprites de enfermero zombi_19
+  - first:
+      213: -3873097861283811139
+    second: Hoja de sprites de enfermero zombi_20
+  - first:
+      213: -8297340733406944203
+    second: Hoja de sprites de enfermero zombi_21
+  - first:
+      213: -8102883220851036413
+    second: Hoja de sprites de enfermero zombi_22
+  - first:
+      213: 9199813783665577645
+    second: Hoja de sprites de enfermero zombi_23
+  - first:
+      213: -6827454966156532846
+    second: Hoja de sprites de enfermero zombi_24
+  - first:
+      213: -6619978777777702644
+    second: Hoja de sprites de enfermero zombi_25
+  - first:
+      213: -1362622752205801629
+    second: Hoja de sprites de enfermero zombi_26
+  - first:
+      213: -7213444428827288711
+    second: Hoja de sprites de enfermero zombi_27
+  - first:
+      213: -1660916819975656887
+    second: Hoja de sprites de enfermero zombi_28
+  - first:
+      213: 4327219028555600480
+    second: Hoja de sprites de enfermero zombi_29
+  - first:
+      213: -2864197410111948231
+    second: Hoja de sprites de enfermero zombi_30
+  - first:
+      213: -290112791118676294
+    second: Hoja de sprites de enfermero zombi_31
+  - first:
+      213: -4514626779792467329
+    second: Hoja de sprites de enfermero zombi_32
+  - first:
+      213: 6527546760279311131
+    second: Hoja de sprites de enfermero zombi_33
+  - first:
+      213: 3963395838213130343
+    second: Hoja de sprites de enfermero zombi_34
+  - first:
+      213: -3177301992364917605
+    second: Hoja de sprites de enfermero zombi_35
+  - first:
+      213: -5101689670942907254
+    second: Hoja de sprites de enfermero zombi_36
+  - first:
+      213: -1493511126424400447
+    second: Hoja de sprites de enfermero zombi_37
+  - first:
+      213: -2350165484676132004
+    second: Hoja de sprites de enfermero zombi_38
+  - first:
+      213: 5675846307275317929
+    second: Hoja de sprites de enfermero zombi_39
+  - first:
+      213: -908108931383917675
+    second: Hoja de sprites de enfermero zombi_40
+  - first:
+      213: -5626512224615632313
+    second: Hoja de sprites de enfermero zombi_41
+  - first:
+      213: -7929365802663221589
+    second: Hoja de sprites de enfermero zombi_42
+  - first:
+      213: 1941855322372406346
+    second: Hoja de sprites de enfermero zombi_43
+  - first:
+      213: 1580885737868001249
+    second: Hoja de sprites de enfermero zombi_44
+  - first:
+      213: -8060054905698153865
+    second: Hoja de sprites de enfermero zombi_45
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 2
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 70
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Hoja de sprites de enfermero zombi_0
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 561
+        width: 256
+        height: 377
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 385ea2c16b2075750800000000000000
+      internalID: 6293501985453434243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoja de sprites de enfermero zombi_1
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 582
+        width: 265
+        height: 370
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52674b7c7c2499db0800000000000000
+      internalID: -4784719703288023515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoja de sprites de enfermero zombi_2
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 572
+        width: 238
+        height: 371
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b6094fd8e1eb2820800000000000000
+      internalID: 2894655575810442933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoja de sprites de enfermero zombi_3
+      rect:
+        serializedVersion: 2
+        x: 923
+        y: 582
+        width: 268
+        height: 357
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2abeda9349586300800000000000000
+      internalID: 245544326587660845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoja de sprites de enfermero zombi_4
+      rect:
+        serializedVersion: 2
+        x: 1209
+        y: 581
+        width: 302
+        height: 366
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f0d8c0c39cb78d90800000000000000
+      internalID: -7095495345118326535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoja de sprites de enfermero zombi_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 91
+        width: 303
+        height: 372
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 619c20a6bd6a3c2a0800000000000000
+      internalID: -6718342757800031978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoja de sprites de enfermero zombi_17
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 92
+        width: 247
+        height: 355
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e3fdaef93ad96370800000000000000
+      internalID: 8316418129537135590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoja de sprites de enfermero zombi_18
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 95
+        width: 243
+        height: 352
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4c62e9d88d2171e0800000000000000
+      internalID: -2201928677013164982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoja de sprites de enfermero zombi_19
+      rect:
+        serializedVersion: 2
+        x: 919
+        y: 92
+        width: 265
+        height: 355
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 534e8bd7312441df0800000000000000
+      internalID: -210470631098489803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoja de sprites de enfermero zombi_20
+      rect:
+        serializedVersion: 2
+        x: 1224
+        y: 89
+        width: 286
+        height: 362
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db07ad5040eff3ac0800000000000000
+      internalID: -3873097861283811139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoja de sprites de enfermero zombi_21
+      rect:
+        serializedVersion: 2
+        x: 601
+        y: 112
+        width: 5
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53466ec609ce9dc80800000000000000
+      internalID: -8297340733406944203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoja de sprites de enfermero zombi_22
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 66
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30f63bc34a6cc8f80800000000000000
+      internalID: -8102883220851036413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoja de sprites de enfermero zombi_23
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 80
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dae012fb4ed4caf70800000000000000
+      internalID: 9199813783665577645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoja de sprites de enfermero zombi_24
+      rect:
+        serializedVersion: 2
+        x: 605
+        y: 62
+        width: 29
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2936346b1e10041a0800000000000000
+      internalID: -6827454966156532846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoja de sprites de enfermero zombi_25
+      rect:
+        serializedVersion: 2
+        x: 887
+        y: 62
+        width: 43
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c097fe1306c1124a0800000000000000
+      internalID: -6619978777777702644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoja de sprites de enfermero zombi_26
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 48
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36778eb83ddf61de0800000000000000
+      internalID: -1362622752205801629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoja de sprites de enfermero zombi_27
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 48
+        width: 5
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97b9abca282b4eb90800000000000000
+      internalID: -7213444428827288711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoja de sprites de enfermero zombi_28
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 46
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94a21efb3fc33f8e0800000000000000
+      internalID: -1660916819975656887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoja de sprites de enfermero zombi_29
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 54
+        width: 5
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0621e56a7ce5d0c30800000000000000
+      internalID: 4327219028555600480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoja de sprites de enfermero zombi_30
+      rect:
+        serializedVersion: 2
+        x: 565
+        y: 46
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93afea371a35048d0800000000000000
+      internalID: -2864197410111948231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoja de sprites de enfermero zombi_31
+      rect:
+        serializedVersion: 2
+        x: 597
+        y: 44
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abef29c14ff49fbf0800000000000000
+      internalID: -290112791118676294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoja de sprites de enfermero zombi_32
+      rect:
+        serializedVersion: 2
+        x: 607
+        y: 32
+        width: 35
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7a11010dd2d851c0800000000000000
+      internalID: -4514626779792467329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoja de sprites de enfermero zombi_33
+      rect:
+        serializedVersion: 2
+        x: 923
+        y: 48
+        width: 23
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b13433da131869a50800000000000000
+      internalID: 6527546760279311131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoja de sprites de enfermero zombi_34
+      rect:
+        serializedVersion: 2
+        x: 951
+        y: 31
+        width: 25
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76884f0148fc00730800000000000000
+      internalID: 3963395838213130343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoja de sprites de enfermero zombi_35
+      rect:
+        serializedVersion: 2
+        x: 1097
+        y: 0
+        width: 23
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9cb2f80ca4f7e3d0800000000000000
+      internalID: -3177301992364917605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoja de sprites de enfermero zombi_37
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 30
+        width: 5
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cd41612b8bf54be0800000000000000
+      internalID: -1493511126424400447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoja de sprites de enfermero zombi_38
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 33
+        width: 5
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c53de7281f8826fd0800000000000000
+      internalID: -2350165484676132004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoja de sprites de enfermero zombi_39
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 32
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a2abd00528a4ce40800000000000000
+      internalID: 5675846307275317929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoja de sprites de enfermero zombi_40
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 31
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 593808ffcbfb563f0800000000000000
+      internalID: -908108931383917675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoja de sprites de enfermero zombi_41
+      rect:
+        serializedVersion: 2
+        x: 835
+        y: 34
+        width: 5
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 742746731fc9ae1b0800000000000000
+      internalID: -5626512224615632313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoja de sprites de enfermero zombi_42
+      rect:
+        serializedVersion: 2
+        x: 927
+        y: 23
+        width: 23
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba6e02660db35f190800000000000000
+      internalID: -7929365802663221589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoja de sprites de enfermero zombi_43
+      rect:
+        serializedVersion: 2
+        x: 1036
+        y: 0
+        width: 46
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4c7537902bd2fa10800000000000000
+      internalID: 1941855322372406346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoja de sprites de enfermero zombi_44
+      rect:
+        serializedVersion: 2
+        x: 1395
+        y: 28
+        width: 5
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ef7a14e33f60f510800000000000000
+      internalID: 1580885737868001249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoja de sprites de enfermero zombi_45
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 0
+        width: 35
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77a87bb64cee42090800000000000000
+      internalID: -8060054905698153865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoja de sprites de enfermero zombi_46
+      rect:
+        serializedVersion: 2
+        x: 1387
+        y: 16
+        width: 5
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5dadcbe5826d4304387aaeb2a86b0aff
+      internalID: 472595044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 83c25f9b8016df8469e6cb6a54391ed4
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Hoja de sprites de enfermero zombi_0: 6293501985453434243
+      Hoja de sprites de enfermero zombi_1: -4784719703288023515
+      Hoja de sprites de enfermero zombi_10: 1224279821976619993
+      Hoja de sprites de enfermero zombi_11: -5907144214655007514
+      Hoja de sprites de enfermero zombi_12: 4677071456267196545
+      Hoja de sprites de enfermero zombi_13: 1151473861685913098
+      Hoja de sprites de enfermero zombi_14: 1894371807628338641
+      Hoja de sprites de enfermero zombi_15: -6718342757800031978
+      Hoja de sprites de enfermero zombi_16: 192948201780055895
+      Hoja de sprites de enfermero zombi_17: 8316418129537135590
+      Hoja de sprites de enfermero zombi_18: -2201928677013164982
+      Hoja de sprites de enfermero zombi_19: -210470631098489803
+      Hoja de sprites de enfermero zombi_2: 2894655575810442933
+      Hoja de sprites de enfermero zombi_20: -3873097861283811139
+      Hoja de sprites de enfermero zombi_21: -8297340733406944203
+      Hoja de sprites de enfermero zombi_22: -8102883220851036413
+      Hoja de sprites de enfermero zombi_23: 9199813783665577645
+      Hoja de sprites de enfermero zombi_24: -6827454966156532846
+      Hoja de sprites de enfermero zombi_25: -6619978777777702644
+      Hoja de sprites de enfermero zombi_26: -1362622752205801629
+      Hoja de sprites de enfermero zombi_27: -7213444428827288711
+      Hoja de sprites de enfermero zombi_28: -1660916819975656887
+      Hoja de sprites de enfermero zombi_29: 4327219028555600480
+      Hoja de sprites de enfermero zombi_3: 245544326587660845
+      Hoja de sprites de enfermero zombi_30: -2864197410111948231
+      Hoja de sprites de enfermero zombi_31: -290112791118676294
+      Hoja de sprites de enfermero zombi_32: -4514626779792467329
+      Hoja de sprites de enfermero zombi_33: 6527546760279311131
+      Hoja de sprites de enfermero zombi_34: 3963395838213130343
+      Hoja de sprites de enfermero zombi_35: -3177301992364917605
+      Hoja de sprites de enfermero zombi_36: -5101689670942907254
+      Hoja de sprites de enfermero zombi_37: -1493511126424400447
+      Hoja de sprites de enfermero zombi_38: -2350165484676132004
+      Hoja de sprites de enfermero zombi_39: 5675846307275317929
+      Hoja de sprites de enfermero zombi_4: -7095495345118326535
+      Hoja de sprites de enfermero zombi_40: -908108931383917675
+      Hoja de sprites de enfermero zombi_41: -5626512224615632313
+      Hoja de sprites de enfermero zombi_42: -7929365802663221589
+      Hoja de sprites de enfermero zombi_43: 1941855322372406346
+      Hoja de sprites de enfermero zombi_44: 1580885737868001249
+      Hoja de sprites de enfermero zombi_45: -8060054905698153865
+      Hoja de sprites de enfermero zombi_46: 472595044
+      Hoja de sprites de enfermero zombi_5: 5862558490729541659
+      Hoja de sprites de enfermero zombi_6: 2000151459421109948
+      Hoja de sprites de enfermero zombi_7: 7401145595852671179
+      Hoja de sprites de enfermero zombi_8: 5751087207924575912
+      Hoja de sprites de enfermero zombi_9: 8999645550319618814
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

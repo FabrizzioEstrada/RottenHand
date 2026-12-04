@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: AnimatorEnfermero
+  m_Controller: {fileID: 9100000, guid: 78b6f72252b35224f8bac58664db421f, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: edcf5abec6232a749984e22fa0de3e79, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: b013f45e708999447afc33ae98363135, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 7366579825971ee49a99b6c577651441, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 31021306ab3e8e941b4a5582b8b89f70, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 2a7a2a8398ee6754c952ff87cf387131, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: c179c54a76a809f4c96b84179142f792, type: 2}
