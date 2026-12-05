@@ -2,6 +2,7 @@
 using UnityEngine;
 using UnityEngine.UI;
 using UnityEngine.InputSystem;
+using UnityEngine.SceneManagement;
 
 public class ControladorInventario : MonoBehaviour
 {
@@ -12,25 +13,40 @@ public class ControladorInventario : MonoBehaviour
     public Sprite imagenPuno;
     public Sprite imagenCuchillo;
     public Sprite imagenBotiquin;
+    public Sprite imagenPistola;
 
     [Header("Objetos recogidos")]
     public bool tieneCuchillo = false;
     public int cantidadBotiquines = 0;
+    public bool tienePistola = false;
 
     [Header("Objeto seleccionado")]
     public string armaActual = "Puno";
 
     private void Start()
     {
-        tieneCuchillo = false;
-        cantidadBotiquines = 0;
+        tienePistola = false;
 
-        EquiparSlotRapido(0);
+        string escenaActual = SceneManager.GetActiveScene().name;
+
+        if (escenaActual == "Nivel2" && DatosPartida.tieneDatos)
+        {
+            CargarInventario();
+        }
+        else
+        {
+            DatosPartida.Reiniciar();
+
+            tieneCuchillo = false;
+            cantidadBotiquines = 0;
+
+            EquiparSlotRapido(0);
+        }
     }
 
     private void Update()
     {
-        if (Keyboard.current == null)
+        if (Keyboard.current == null || Time.timeScale == 0f)
             return;
 
         if (Keyboard.current.digit1Key.wasPressedThisFrame)
@@ -81,19 +97,27 @@ public class ControladorInventario : MonoBehaviour
                 break;
 
             case 3:
-                armaActual = "Vacio";
-                MostrarImagen(null);
+                if (!tienePistola || imagenPistola == null)
+                {
+                    Debug.Log("No tienes pistola.");
+                    return;
+                }
+
+                armaActual = "Pistola";
+                MostrarImagen(imagenPistola);
                 break;
         }
     }
 
     private void MostrarImagen(Sprite imagen)
     {
+        if (casillaArmaUI == null)
+            return;
+
         casillaArmaUI.sprite = imagen;
         casillaArmaUI.enabled = imagen != null;
     }
 
-    // RECOGER OBJETOS DEL MAPA
     public void RecogerArma(string nombreObjeto, Sprite icono)
     {
         if (icono == null)
@@ -115,9 +139,17 @@ public class ControladorInventario : MonoBehaviour
 
             Debug.Log("Botiquines disponibles: " + cantidadBotiquines);
         }
+        else if (nombre.Contains("pistola"))
+        {
+            imagenPistola = icono;
+            tienePistola = true;
+
+            EquiparSlotRapido(3);
+
+            Debug.Log("¡Has recogido la pistola!");
+        }
     }
 
-    // CONSUMIR UN BOTIQUÍN
     public void UsarBotiquin()
     {
         if (cantidadBotiquines <= 0 || armaActual != "Botiquin")
@@ -135,5 +167,44 @@ public class ControladorInventario : MonoBehaviour
         {
             EquiparSlotRapido(0);
         }
+    }
+
+    public void GuardarInventario()
+    {
+        DatosPartida.tieneDatos = true;
+
+        DatosPartida.tieneCuchillo = tieneCuchillo;
+        DatosPartida.cantidadBotiquines = cantidadBotiquines;
+
+        DatosPartida.imagenCuchillo = imagenCuchillo;
+        DatosPartida.imagenBotiquin = imagenBotiquin;
+
+        DatosPartida.armaActual = armaActual;
+
+        Debug.Log("Inventario guardado correctamente.");
+    }
+
+    private void CargarInventario()
+    {
+        tieneCuchillo = DatosPartida.tieneCuchillo;
+        cantidadBotiquines = DatosPartida.cantidadBotiquines;
+
+        imagenCuchillo = DatosPartida.imagenCuchillo;
+        imagenBotiquin = DatosPartida.imagenBotiquin;
+
+        EquiparSlotRapido(0);
+
+        switch (DatosPartida.armaActual)
+        {
+            case "Cuchillo":
+                EquiparSlotRapido(1);
+                break;
+
+            case "Botiquin":
+                EquiparSlotRapido(2);
+                break;
+        }
+
+        Debug.Log("Inventario recuperado correctamente.");
     }
 }

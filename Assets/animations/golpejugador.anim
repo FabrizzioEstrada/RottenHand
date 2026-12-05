@@ -24,8 +24,8 @@ AnimationClip:
       value: {fileID: -5279998412771972172, guid: 3fe4a2a83b2dba14f864e5b843964f50, type: 3}
     - time: 0.2
       value: {fileID: 4176027346604847098, guid: 3fe4a2a83b2dba14f864e5b843964f50, type: 3}
-    - time: 0.4
-      value: {fileID: 7109524748860197286, guid: 3fe4a2a83b2dba14f864e5b843964f50, type: 3}
+    - time: 0.3
+      value: {fileID: -5279998412771972172, guid: 3fe4a2a83b2dba14f864e5b843964f50, type: 3}
     - time: 0.6
       value: {fileID: 6653699639289897100, guid: 3fe4a2a83b2dba14f864e5b843964f50, type: 3}
     - time: 0.7
@@ -54,7 +54,7 @@ AnimationClip:
     pptrCurveMapping:
     - {fileID: -5279998412771972172, guid: 3fe4a2a83b2dba14f864e5b843964f50, type: 3}
     - {fileID: 4176027346604847098, guid: 3fe4a2a83b2dba14f864e5b843964f50, type: 3}
-    - {fileID: 7109524748860197286, guid: 3fe4a2a83b2dba14f864e5b843964f50, type: 3}
+    - {fileID: -5279998412771972172, guid: 3fe4a2a83b2dba14f864e5b843964f50, type: 3}
     - {fileID: 6653699639289897100, guid: 3fe4a2a83b2dba14f864e5b843964f50, type: 3}
     - {fileID: -5279998412771972172, guid: 3fe4a2a83b2dba14f864e5b843964f50, type: 3}
   m_AnimationClipSettings:
@@ -81,4 +81,11 @@ AnimationClip:
   m_EulerEditorCurves: []
   m_HasGenericRootTransform: 0
   m_HasMotionFloatCurves: 0
-  m_Events: []
+  m_Events:
+  - time: 0.3
+    functionName: SonidoPuno
+    data: 
+    objectReferenceParameter: {fileID: 0}
+    floatParameter: 0
+    intParameter: 0
+    messageOptions: 0

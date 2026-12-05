@@ -1,8 +1,9 @@
+
 using UnityEngine;
 
 public class EnemyController : MonoBehaviour
 {
-    [Header("Configuración del Enemigo")]
+    [Header("Configuracion del Enemigo")]
     public Transform player;
     public float detectionRadius = 5.0f;
     public float speed = 2.0f;
@@ -13,8 +14,17 @@ public class EnemyController : MonoBehaviour
     [Header("UI Barra de Vida")]
     public BarraVidaEnemigo barraVida;
 
-    [Header("Loot / Recompensa")]
-    public GameObject objetoASoltar; // Arrastra aquí el Prefab del Cuchillo (Opcional)
+    [Header("Loot / Recompensa garantizada")]
+    public GameObject objetoASoltar;
+
+    [Header("Recompensa aleatoria")]
+    public bool activarLootAleatorio = false;
+    public GameObject prefabRecompensa;
+
+    [Range(0f, 100f)]
+    public float probabilidad = 30f;
+
+    public float alturaRecompensa = -0.9f;
 
     [Header("Ataque del Zombi")]
     public float tiempoEntreAtaques = 1.0f;
@@ -38,7 +48,6 @@ public class EnemyController : MonoBehaviour
 
         vidaMaxima = vida;
 
-        // Inicializar la barra de vida sobre el zombi
         if (barraVida != null)
         {
             barraVida.InicializarVida(vidaMaxima);
@@ -46,7 +55,9 @@ public class EnemyController : MonoBehaviour
 
         if (player == null)
         {
-            GameObject jugadorObj = GameObject.FindGameObjectWithTag("Player");
+            GameObject jugadorObj =
+                GameObject.FindGameObjectWithTag("Player");
+
             if (jugadorObj != null)
             {
                 player = jugadorObj.transform;
@@ -56,33 +67,48 @@ public class EnemyController : MonoBehaviour
 
     void Update()
     {
-        if (muerto || player == null || estaSiendoEmpujado)
+        if (muerto || player == null ||
+            estaSiendoEmpujado)
         {
-            if (estaSiendoEmpujado) return;
+            if (estaSiendoEmpujado)
+                return;
+
             movement = Vector2.zero;
             enMovimiento = false;
             return;
         }
 
-        float distanciaPlayer = Vector2.Distance(transform.position, player.position);
+        float distanciaPlayer = Vector2.Distance(
+            transform.position,
+            player.position
+        );
 
         if (distanciaPlayer < detectionRadius)
         {
-            Vector2 direction = (player.position - transform.position).normalized;
+            Vector2 direction =
+                (player.position - transform.position)
+                .normalized;
 
             if (direction.x < 0)
             {
-                transform.localScale = new Vector3(-1, 1, 1);
+                transform.localScale =
+                    new Vector3(-1, 1, 1);
             }
             else if (direction.x > 0)
             {
-                transform.localScale = new Vector3(1, 1, 1);
+                transform.localScale =
+                    new Vector3(1, 1, 1);
             }
 
-            // Evita que la barra de vida se voltee al girar el zombi
             if (barraVida != null)
             {
-                barraVida.transform.localScale = new Vector3(Mathf.Sign(transform.localScale.x) * 0.01f, 0.01f, 0.01f);
+                barraVida.transform.localScale =
+                    new Vector3(
+                        Mathf.Sign(transform.localScale.x)
+                        * 0.01f,
+                        0.01f,
+                        0.01f
+                    );
             }
 
             movement = new Vector2(direction.x, 0);
@@ -96,9 +122,13 @@ public class EnemyController : MonoBehaviour
 
         if (animator != null)
         {
-            animator.SetBool("enMovimiento", enMovimiento);
+            animator.SetBool(
+                "enMovimiento",
+                enMovimiento
+            );
 
-            if (enMovimiento && Time.time >= tiempoSiguienteAtaque)
+            if (enMovimiento &&
+                Time.time >= tiempoSiguienteAtaque)
             {
                 animator.SetBool("Atacando", false);
             }
@@ -107,20 +137,29 @@ public class EnemyController : MonoBehaviour
 
     private void FixedUpdate()
     {
-        if (muerto || rb == null || estaSiendoEmpujado) return;
+        if (muerto || rb == null ||
+            estaSiendoEmpujado)
+            return;
 
-        rb.MovePosition(rb.position + movement * speed * Time.fixedDeltaTime);
+        rb.MovePosition(
+            rb.position +
+            movement * speed * Time.fixedDeltaTime
+        );
     }
 
-    // RECIBIR DAÑO Y APLICAR EMPUJE HACIA ATRÁS
-    public void RecibeDanio(Vector3 posicionAtacante, int cantidadDanioRecibido)
+    public void RecibeDanio(
+        Vector3 posicionAtacante,
+        int cantidadDanioRecibido)
     {
-        if (muerto) return;
+        if (muerto)
+            return;
 
         vida -= cantidadDanioRecibido;
-        Debug.Log("¡El zombi recibió daño! Vida restante: " + vida);
 
-        // Actualizar la barra flotante
+        Debug.Log(
+            "Vida restante del zombi: " + vida
+        );
+
         if (barraVida != null)
         {
             barraVida.ActualizarVida(vida);
@@ -132,27 +171,38 @@ public class EnemyController : MonoBehaviour
             return;
         }
 
-        // Aplicar fuerza de retroceso (Knockback)
         if (rb != null)
         {
             estaSiendoEmpujado = true;
 
-            // Dirección horizontal hacia donde fue empujado (alejándolo del jugador)
-            float direccionHorizontal = transform.position.x - posicionAtacante.x;
-            Vector2 direccionEmpuje = new Vector2(Mathf.Sign(direccionHorizontal), 0.3f).normalized;
+            float direccionHorizontal =
+                transform.position.x -
+                posicionAtacante.x;
 
-            // Reinicia la velocidad actual y aplica el impulso
+            Vector2 direccionEmpuje =
+                new Vector2(
+                    Mathf.Sign(direccionHorizontal),
+                    0.3f
+                ).normalized;
+
             rb.linearVelocity = Vector2.zero;
-            rb.AddForce(direccionEmpuje * fuerzaEmpuje, ForceMode2D.Impulse);
 
-            // Detener el empuje después de un breve tiempo
-            Invoke(nameof(DetenerEmpuje), duracionEmpuje);
+            rb.AddForce(
+                direccionEmpuje * fuerzaEmpuje,
+                ForceMode2D.Impulse
+            );
+
+            Invoke(
+                nameof(DetenerEmpuje),
+                duracionEmpuje
+            );
         }
     }
 
     private void DetenerEmpuje()
     {
         estaSiendoEmpujado = false;
+
         if (rb != null)
         {
             rb.linearVelocity = Vector2.zero;
@@ -161,25 +211,72 @@ public class EnemyController : MonoBehaviour
 
     private void Morir()
     {
+        if (muerto)
+            return;
+
         muerto = true;
         movement = Vector2.zero;
-        Debug.Log("¡El zombi ha muerto!");
 
-        // Si tiene un objeto asignado, lo instancia un poco más abajo (hacia el piso)
+        Debug.Log("Zombi derrotado.");
+
+        // Recompensa garantizada.
         if (objetoASoltar != null)
         {
-            Vector3 posicionPiso = transform.position + new Vector3(0, -0.9f, 0); // Ajusta -0.8f si necesitas que baje más o menos
-            Instantiate(objetoASoltar, posicionPiso, Quaternion.identity);
+            Vector3 posicionPiso =
+                transform.position +
+                new Vector3(0, -0.9f, 0);
+
+            Instantiate(
+                objetoASoltar,
+                posicionPiso,
+                Quaternion.identity
+            );
         }
+
+        // Recompensa aleatoria.
+        GenerarRecompensaAleatoria();
 
         Destroy(gameObject);
     }
 
-    private void OnCollisionStay2D(Collision2D collision)
+    private void GenerarRecompensaAleatoria()
     {
-        if (muerto || estaSiendoEmpujado) return;
+        if (!activarLootAleatorio ||
+            prefabRecompensa == null)
+            return;
 
-        if (collision.gameObject.CompareTag("Player") || collision.gameObject.name == "Jugador")
+        if (probabilidad <= 0f)
+            return;
+
+        if (probabilidad < 100f &&
+            Random.value >= probabilidad / 100f)
+            return;
+
+        Vector3 posicion =
+            transform.position +
+            new Vector3(
+                objetoASoltar != null ? 0.7f : 0f,
+                alturaRecompensa,
+                0f
+            );
+
+        Instantiate(
+            prefabRecompensa,
+            posicion,
+            Quaternion.identity
+        );
+
+        Debug.Log("Recompensa generada.");
+    }
+
+    private void OnCollisionStay2D(
+        Collision2D collision)
+    {
+        if (muerto || estaSiendoEmpujado)
+            return;
+
+        if (collision.gameObject.CompareTag("Player") ||
+            collision.gameObject.name == "Jugador")
         {
             if (Time.time >= tiempoSiguienteAtaque)
             {
@@ -188,14 +285,27 @@ public class EnemyController : MonoBehaviour
                     animator.SetBool("Atacando", true);
                 }
 
-                Movimiento2d jugador = collision.gameObject.GetComponent<Movimiento2d>();
+                Movimiento2d jugador =
+                    collision.gameObject
+                    .GetComponent<Movimiento2d>();
+
                 if (jugador != null)
                 {
-                    Vector2 direccionDanio = new Vector2(transform.position.x, 0);
-                    jugador.RecibeDanio(direccionDanio, cantidadDanio);
+                    Vector2 direccionDanio =
+                        new Vector2(
+                            transform.position.x,
+                            0
+                        );
+
+                    jugador.RecibeDanio(
+                        direccionDanio,
+                        cantidadDanio
+                    );
                 }
 
-                tiempoSiguienteAtaque = Time.time + tiempoEntreAtaques;
+                tiempoSiguienteAtaque =
+                    Time.time + tiempoEntreAtaques;
+
                 Invoke(nameof(ResetAtacando), 0.3f);
             }
         }
@@ -212,6 +322,10 @@ public class EnemyController : MonoBehaviour
     void OnDrawGizmosSelected()
     {
         Gizmos.color = Color.red;
-        Gizmos.DrawWireSphere(transform.position, detectionRadius);
+
+        Gizmos.DrawWireSphere(
+            transform.position,
+            detectionRadius
+        );
     }
 }

@@ -8,14 +8,17 @@ public class Movimiento2d : MonoBehaviour
     public Vector2 direccion;
     public Rigidbody2D rb2D;
 
+    [Header("Movimiento")]
     public float velocidadMovimiento = 5f;
     public float fuerzasalto = 5f;
 
+    [Header("Deteccion del suelo")]
     public LayerMask queesSuelo;
     public Transform controladorSuelo;
     public Vector3 dimensionesCaja;
     public bool enSuelo;
 
+    [Header("Vida del jugador")]
     public float vida = 100f;
     public float vidaMaxima = 100f;
 
@@ -25,14 +28,17 @@ public class Movimiento2d : MonoBehaviour
     [Header("Pantalla de muerte")]
     public ControladorMuerte controladorMuerte;
 
+    [Header("Animaciones")]
     public Animator animator;
 
     private bool atacando;
     private bool atacandoCuchillo;
+    private bool animandoPistola;
 
     private ControladorInventario inventario;
+    private ControladorMunicion municion;
 
-    [Header("Ataque Melee Puño")]
+    [Header("Ataque Puno")]
     public Transform controladorAtaque;
     public float radioAtaque = 0.5f;
     public int danioAtaque = 20;
@@ -42,6 +48,10 @@ public class Movimiento2d : MonoBehaviour
     public float radioAtaqueCuchillo = 0.8f;
     public int danioCuchillo = 35;
 
+    [Header("Configuracion Pistola")]
+    public float duracionAnimacionPistola = 0.5f;
+    public int danioPistola = 50;
+
     private void Awake()
     {
         Controles = new Controles();
@@ -50,9 +60,20 @@ public class Movimiento2d : MonoBehaviour
     private void Start()
     {
         inventario = GetComponent<ControladorInventario>();
+        municion = GetComponent<ControladorMunicion>();
+
+        if (rb2D == null)
+            rb2D = GetComponent<Rigidbody2D>();
+
+        if (animator == null)
+            animator = GetComponent<Animator>();
 
         if (inventario == null)
-            Debug.LogError("No se encontró ControladorInventario en el Jugador.");
+        {
+            Debug.LogError(
+                "No se encontro ControladorInventario."
+            );
+        }
     }
 
     private void OnEnable()
@@ -68,20 +89,31 @@ public class Movimiento2d : MonoBehaviour
             Controles.Movimiento.Saltar.started -= AlSaltar;
             Controles.Disable();
         }
+
+        CancelInvoke(nameof(FinAtaquePuno));
+        CancelInvoke(nameof(FinAtaqueCuchillo));
+        CancelInvoke(nameof(FinAnimacionPistola));
+
+        FinAtaquePuno();
+        FinAtaqueCuchillo();
+        FinAnimacionPistola();
+
+        direccion = Vector2.zero;
     }
 
-    private void AlSaltar(UnityEngine.InputSystem.InputAction.CallbackContext contexto)
+    private void AlSaltar(InputAction.CallbackContext contexto)
     {
-        if (!muerto)
+        if (!muerto && Time.timeScale > 0f)
             Saltar();
     }
 
     private void Update()
     {
-        if (muerto)
+        if (muerto || Time.timeScale == 0f)
             return;
 
-        direccion = Controles.Movimiento.Mover.ReadValue<Vector2>();
+        direccion = Controles.Movimiento.Mover
+            .ReadValue<Vector2>();
 
         if (controladorSuelo != null)
         {
@@ -95,32 +127,20 @@ public class Movimiento2d : MonoBehaviour
 
         if (animator != null)
         {
-            animator.SetFloat("movement", Mathf.Abs(direccion.x));
+            animator.SetFloat(
+                "movement",
+                Mathf.Abs(direccion.x)
+            );
+
             animator.SetBool("ensuelo", enSuelo);
         }
 
         if (direccion.x < 0)
             transform.localScale = new Vector3(-1, 1, 1);
+
         else if (direccion.x > 0)
             transform.localScale = new Vector3(1, 1, 1);
 
-        // CAMBIAR ARMAS
-        if (inventario != null && Keyboard.current != null)
-        {
-            if (Keyboard.current.digit1Key.wasPressedThisFrame)
-                inventario.EquiparSlotRapido(0);
-
-            if (Keyboard.current.digit2Key.wasPressedThisFrame)
-                inventario.EquiparSlotRapido(1);
-
-            if (Keyboard.current.digit3Key.wasPressedThisFrame)
-                inventario.EquiparSlotRapido(2);
-
-            if (Keyboard.current.digit4Key.wasPressedThisFrame)
-                inventario.EquiparSlotRapido(3);
-        }
-
-        // ATACAR CON EL BOTON IZQUIERDO DEL MOUSE
         if (Mouse.current != null &&
             Mouse.current.leftButton.wasPressedThisFrame)
         {
@@ -130,16 +150,13 @@ public class Movimiento2d : MonoBehaviour
 
     private void FixedUpdate()
     {
-        if (muerto)
+        if (muerto || rb2D == null)
             return;
 
-        if (rb2D != null)
-        {
-            rb2D.linearVelocity = new Vector2(
-                direccion.x * velocidadMovimiento,
-                rb2D.linearVelocity.y
-            );
-        }
+        rb2D.linearVelocity = new Vector2(
+            direccion.x * velocidadMovimiento,
+            rb2D.linearVelocity.y
+        );
     }
 
     private void Saltar()
@@ -153,20 +170,37 @@ public class Movimiento2d : MonoBehaviour
         }
     }
 
+    // ACCION SEGUN EL INVENTARIO
+
     private void EjecutarAccionSegunObjeto()
     {
         if (inventario == null || muerto)
             return;
 
-        if (inventario.armaActual == "Puno")
-            AtacarPuno();
+        if (atacando || atacandoCuchillo || animandoPistola)
+            return;
 
-        else if (inventario.armaActual == "Cuchillo")
-            AtacarCuchillo();
+        switch (inventario.armaActual)
+        {
+            case "Puno":
+                AtacarPuno();
+                break;
 
-        else if (inventario.armaActual == "Botiquin")
-            UsarBotiquin();
+            case "Cuchillo":
+                AtacarCuchillo();
+                break;
+
+            case "Botiquin":
+                UsarBotiquin();
+                break;
+
+            case "Pistola":
+                AnimarPistola();
+                break;
+        }
     }
+
+    // BOTIQUIN
 
     private void UsarBotiquin()
     {
@@ -181,20 +215,23 @@ public class Movimiento2d : MonoBehaviour
 
         if (vida >= vidaMaxima)
         {
-            Debug.Log("Tu vida ya está al máximo.");
+            Debug.Log("Tu vida ya esta al maximo.");
             return;
         }
 
         vida = Mathf.Min(vida + 50f, vidaMaxima);
 
-        Debug.Log("Te has curado 50 HP. Vida actual: " + vida);
+        Debug.Log("Vida actual: " + vida);
 
         inventario.UsarBotiquin();
     }
 
+    // PUNO
+
     public void AtacarPuno()
     {
-        if (muerto || atacando || atacandoCuchillo)
+        if (muerto || atacando ||
+            atacandoCuchillo || animandoPistola)
             return;
 
         atacando = true;
@@ -215,9 +252,12 @@ public class Movimiento2d : MonoBehaviour
             animator.SetBool("Atacando", false);
     }
 
+    // CUCHILLO
+
     public void AtacarCuchillo()
     {
-        if (muerto || atacando || atacandoCuchillo)
+        if (muerto || atacando ||
+            atacandoCuchillo || animandoPistola)
             return;
 
         atacandoCuchillo = true;
@@ -225,7 +265,10 @@ public class Movimiento2d : MonoBehaviour
         if (animator != null)
             animator.SetBool("atacandoCuchillo", true);
 
-        AplicarDanioMelee(radioAtaqueCuchillo, danioCuchillo);
+        AplicarDanioMelee(
+            radioAtaqueCuchillo,
+            danioCuchillo
+        );
 
         Invoke(nameof(FinAtaqueCuchillo), 0.4f);
     }
@@ -238,6 +281,58 @@ public class Movimiento2d : MonoBehaviour
             animator.SetBool("atacandoCuchillo", false);
     }
 
+    // PISTOLA Y CONTADOR VIRTUAL
+
+    private void AnimarPistola()
+    {
+        if (muerto || atacando || atacandoCuchillo ||
+            animandoPistola || animator == null)
+            return;
+
+        if (inventario == null || !inventario.tienePistola)
+            return;
+
+        if (municion == null)
+        {
+            Debug.LogWarning(
+                "No se encontro ControladorMunicion."
+            );
+
+            return;
+        }
+
+        // Actualizar el contador virtual.
+        if (!municion.ConsumirUnidad())
+        {
+            Debug.Log("No quedan unidades disponibles.");
+            return;
+        }
+
+        animandoPistola = true;
+
+        animator.SetBool("disparandoPistola", true);
+
+        AplicarDanioMelee(
+            radioAtaqueCuchillo,
+            danioPistola
+        );
+
+        Invoke(
+            nameof(FinAnimacionPistola),
+            duracionAnimacionPistola
+        );
+    }
+
+    public void FinAnimacionPistola()
+    {
+        animandoPistola = false;
+
+        if (animator != null)
+            animator.SetBool("disparandoPistola", false);
+    }
+
+    // SISTEMA DE DANIO
+
     private void AplicarDanioMelee(float radio, int danio)
     {
         if (controladorAtaque == null)
@@ -249,24 +344,40 @@ public class Movimiento2d : MonoBehaviour
             queEsEnemigo
         );
 
+        var enemigosProcesados =
+            new System.Collections.Generic.HashSet<EnemyController>();
+
         foreach (Collider2D enemigo in enemigos)
         {
             EnemyController zombie =
                 enemigo.GetComponentInParent<EnemyController>();
 
-            if (zombie != null)
-                zombie.RecibeDanio(transform.position, danio);
+            if (zombie != null &&
+                enemigosProcesados.Add(zombie))
+            {
+                zombie.RecibeDanio(
+                    transform.position,
+                    danio
+                );
+            }
         }
     }
+
+    // GIZMOS
 
     private void OnDrawGizmosSelected()
     {
         if (controladorAtaque != null)
         {
             Gizmos.color = Color.red;
-            Gizmos.DrawWireSphere(controladorAtaque.position, radioAtaque);
+
+            Gizmos.DrawWireSphere(
+                controladorAtaque.position,
+                radioAtaque
+            );
 
             Gizmos.color = Color.yellow;
+
             Gizmos.DrawWireSphere(
                 controladorAtaque.position,
                 radioAtaqueCuchillo
@@ -286,6 +397,8 @@ public class Movimiento2d : MonoBehaviour
             );
         }
     }
+
+    // RECIBIR DANIO
 
     public void RecibeDanio(Vector2 direccion, int cantDanio)
     {
@@ -310,11 +423,21 @@ public class Movimiento2d : MonoBehaviour
                 1
             ).normalized;
 
-            rb2D.AddForce(rebote, ForceMode2D.Impulse);
+            rb2D.AddForce(
+                rebote,
+                ForceMode2D.Impulse
+            );
         }
 
         Invoke(nameof(DesactivaDanio), 0.5f);
     }
+
+    public void DesactivaDanio()
+    {
+        recibiendoDanio = false;
+    }
+
+    // MUERTE DEL JUGADOR
 
     private void Morir()
     {
@@ -335,14 +458,11 @@ public class Movimiento2d : MonoBehaviour
         }
         else
         {
-            Debug.LogError("No se ha asignado el ControladorMuerte al jugador.");
+            Debug.LogError(
+                "No se ha asignado el ControladorMuerte."
+            );
         }
 
         enabled = false;
-    }
-
-    public void DesactivaDanio()
-    {
-        recibiendoDanio = false;
     }
 }
